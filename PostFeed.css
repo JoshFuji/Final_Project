@@ -1,0 +1,118 @@
+.post-feed-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+  background-color: #f7fafc;
+}
+
+.post-feed-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.post-feed-controls {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 2rem;
+}
+
+.post-feed-controls input,
+.post-feed-controls select {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  flex: 1;
+}
+
+.post-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 90vw;            /* make it responsive to screen */
+  max-width: 1100px;      /* allow it to grow on large screens */
+  margin: 1rem auto;
+  transition: box-shadow 0.2s ease;
+  overflow: visible;
+}
+
+.post-card:hover {
+  background: #f0f4f8;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.post-card h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.post-card p {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 0.3rem;
+}
+.create-post-button {
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.create-post-button button {
+  background-color: #9a5fd1;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.create-post-button button:hover {
+  background-color: oklch(60% 0.182 276.935);
+}
+ul {
+  list-style: none;
+}
+.post-thumbnail {
+  display: block;
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin: 0.75rem 0;
+  object-fit: contain;
+}
+
+.post-meta {
+  margin-top: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.post-meta button {
+  background-color: oklch(58.5% 0.233 277.117);
+  color: white;
+  border: none;
+  padding: 0.4rem 0.75rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.post-meta button:hover {
+  background-color: oklch(60% 0.182 276.935);
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+

@@ -1,0 +1,47 @@
+.navbar {
+  width: 100%;
+  background-color: oklch(58.5% 0.233 277.117);
+  padding: 1rem 0;
+  color: white;
+  width: 100vw;
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 999;
+}
+
+.nav-container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.nav-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links a {
+  margin-left: 1rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+.nav-search {
+  flex: 1;
+  max-width: 300px;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: none;
+}
